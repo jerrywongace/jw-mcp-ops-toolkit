@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "jw-ops-toolkit": {
+      "command": "python",
+      "args": ["-m", "src.mcp_server"],
+      "cwd": "/path/to/jw-mcp-ops-toolkit"
+    }
+  }
+}
